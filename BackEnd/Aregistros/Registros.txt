@@ -1,0 +1,26 @@
+mkdir backend
+cd backend
+npm init -y
+
+npm install express pg cors dotenv
+
+npm install --save-dev nodemon
+
+//Estrutura de Pastas
+backend/
+  controllers/
+    livrosController.js
+    usuariosController.js
+    carrinhoController.js
+  models/
+    livrosModel.js
+    usuariosModel.js
+    carrinhoModel.js
+  routes/
+    livrosRoutes.js
+    usuariosRoutes.js
+    carrinhoRoutes.js
+  uploads/       <-- aqui vão os arquivos dos livros
+  server.js
+  package.json
+
